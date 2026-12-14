@@ -1,0 +1,8 @@
+# PiShield runtime data, backups, docs & Python cache
+data/
+backups/
+docs/
+feeds/*.txt
+__pycache__/
+*.pyc
+.DS_Store
